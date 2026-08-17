@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Willmer Largo — Software &amp; Web Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav-inner">
+    <a href="#top" class="logo"><span class="node"></span>WILLMER.LARGO</a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="burger" id="burgerBtn" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#about"><span class="idx">01</span>About</a></li>
+    <li><a href="#skills"><span class="idx">02</span>Skills</a></li>
+    <li><a href="#experience"><span class="idx">03</span>Experience</a></li>
+    <li><a href="#work"><span class="idx">04</span>Work</a></li>
+    <li><a href="#contact"><span class="idx">05</span>Contact</a></li>
+  </ul>
+</div>
+
+<main id="top">
+
+  <section class="hero wrap">
+    <div class="hero-top">
+      <div class="profile-frame">
+        <img src="img/profile.jpg" alt="Willmer Largo">
+      </div>
+      <div class="terminal">
+        <div class="terminal-bar"><span class="node" style="background:var(--yellow-dim)"></span>status.sh</div>
+        <div class="terminal-body">
+          <div><span class="prompt">$</span> whoami</div>
+          <div>willmer_largo</div>
+          <div style="margin-top:8px;"><span class="prompt">$</span> role --current</div>
+          <div>software_dev · web_dev · technical_support</div>
+          <div style="margin-top:8px;"><span class="prompt">$</span> status</div>
+          <div>available_for_work<span class="cursor"></span></div>
+        </div>
+      </div>
+    </div>
+
+    <h1>Willmer <span>Largo</span></h1>
+    <p class="role">Software &amp; Web Developer, and Technical Support Specialist — I build practical software, ship clean web interfaces, and keep the systems behind them running.</p>
+
+    <div class="hero-cta">
+      <a href="#work" class="btn btn-solid">View work</a>
+      <a href="#contact" class="btn btn-ghost">Get in touch</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="eyebrow">01 / About</div>
+      <div class="about-grid">
+        <div>
+          <p>I'm Willmer Largo, a software and web developer with a strong technical support background. I like problems that sit at the intersection of writing code and keeping real systems running — the kind of work where you build the tool and then make sure it actually works for the person using it.</p>
+          <p>On the development side, I build web applications and internal tools from front end to back end. On the support side, I diagnose issues, fix what's broken, and translate technical problems into plain language for the people relying on the system. That combination means I tend to build software with reliability and maintenance in mind, not just a demo that works once.</p>
+        </div>
+        <div class="spec-sheet">
+          <div class="spec-row"><span class="k">Focus</span><span class="v">Web &amp; Software Dev</span></div>
+          <div class="spec-row"><span class="k">Also</span><span class="v">Technical Support</span></div>
+          <div class="spec-row"><span class="k">Status</span><span class="v">Open to work</span></div>
+          <div class="spec-row"><span class="k">Experience</span><span class="v">18 yrs (electrical)</span></div>
+          <div class="spec-row"><span class="k">Based</span><span class="v">Remote-friendly</span></div>
+          <div class="spec-row"><span class="k">Contact</span><span class="v">See below ↓</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="eyebrow">02 / Skills</div>
+
+      <div class="skill-group">
+        <h3><span class="node"></span>Development</h3>
+        <div class="tags">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+          <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">PHP</span>
+          <span class="tag">MySQL</span><span class="tag">REST APIs</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3><span class="node"></span>Tools &amp; Platforms</h3>
+        <div class="tags">
+          <span class="tag">Git / GitHub</span><span class="tag">VS Code</span>
+          <span class="tag">Linux</span><span class="tag">Windows Server</span>
+          <span class="tag">Postman</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3><span class="node"></span>Support &amp; Systems</h3>
+        <div class="tags">
+          <span class="tag">Troubleshooting</span><span class="tag">Networking Basics</span>
+          <span class="tag">Ticketing Systems</span><span class="tag">Hardware Diagnostics</span>
+          <span class="tag">User Training</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <div class="eyebrow">03 / Experience</div>
+      <div class="timeline">
+        <div class="timeline-row">
+          <div class="timeline-date">2005 — 2023</div>
+          <div class="timeline-body">
+            <h3>Electrician</h3>
+            <p class="timeline-company">Homeland TV</p>
+            <p>18 years of hands-on electrical and technical work — diagnosing faults, wiring systems, and keeping equipment running reliably. That same troubleshoot-first mindset now carries over directly into how I approach software and technical support: find the fault, fix it properly, verify it holds.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="eyebrow">04 / Selected work</div>
+
+      <div class="projects">
+        <div class="project-card">
+          <div class="project-bar"><span><span class="node" style="background:var(--yellow-dim)"></span>hotel-system-api-crud</span><span>PHP</span></div>
+          <div class="project-body">
+            <h3>Hotel System API (CRUD)</h3>
+            <p>A CRUD API built for a hotel management system, handling create, read, update, and delete operations for hotel data.</p>
+            <div class="project-tags"><span>PHP</span></div>
+            <a href="https://github.com/willmerlargo123/hotel-system-api-crud" class="project-link">View on GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-bar"><span><span class="node" style="background:var(--yellow-dim)"></span>Largo_Hotel_Website</span><span>PHP</span></div>
+          <div class="project-body">
+            <h3>Largo Hotel Website</h3>
+            <p>A hotel website built to pair with the CRUD API above — front-facing pages for browsing and booking.</p>
+            <div class="project-tags"><span>PHP</span></div>
+            <a href="https://github.com/willmerlargo123/Largo_Hotel_Website" class="project-link">View on GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-bar"><span><span class="node" style="background:var(--yellow-dim)"></span>IT-302-LARGO</span><span>Dockerfile</span></div>
+          <div class="project-body">
+            <h3>IT-302 Largo</h3>
+            <p>A containerized coursework project set up with Docker for consistent builds and deployment.</p>
+            <div class="project-tags"><span>Docker</span></div>
+            <a href="https://github.com/willmerlargo123/IT-302-LARGO" class="project-link">View on GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-bar"><span><span class="node" style="background:var(--yellow-dim)"></span>willmer-pratice-github</span><span>Dockerfile</span></div>
+          <div class="project-body">
+            <h3>GitHub Practice</h3>
+            <p>A practice repository for working through Git and GitHub workflows, version control, and Docker basics.</p>
+            <div class="project-tags"><span>Docker</span><span>Git</span></div>
+            <a href="https://github.com/willmerlargo123/willmer-pratice-github" class="project-link">View on GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-bar"><span><span class="node" style="background:var(--yellow-dim)"></span>LARGOPRATICE</span><span>repo</span></div>
+          <div class="project-body">
+            <h3>Largo Practice</h3>
+            <p>A general practice and learning repository for testing out code and concepts.</p>
+            <div class="project-tags"><span>Practice</span></div>
+            <a href="https://github.com/willmerlargo123/LARGOPRATICE" class="project-link">View on GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-bar"><span><span class="node" style="background:var(--yellow-dim)"></span>largo</span><span>repo</span></div>
+          <div class="project-body">
+            <h3>Largo</h3>
+            <p>A personal repository — check the link below for the latest details.</p>
+            <div class="project-tags"><span>Code</span></div>
+            <a href="https://github.com/willmerlargo123/largo" class="project-link">View on GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+      <p class="note">Pulled straight from your GitHub — feel free to send me better titles/descriptions for any of these, or tell me which ones to drop.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="eyebrow">05 / Contact</div>
+      <div class="contact-panel">
+        <h2>Have something to build or fix? Let's talk.</h2>
+        <div class="contact-links">
+          <a href="mailto:Willmerlargo704@gmail.com"><span class="node"></span>Willmerlargo704@gmail.com</a>
+          <a href="tel:+639087728907"><span class="node"></span>0908 772 8907</a>
+          <a href="https://github.com/willmerlargo123" target="_blank" rel="noopener"><span class="node"></span>github.com/willmerlargo123</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <span>© 2026 Willmer Largo</span>
+  <span>Built with code, not templates.</span>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
